@@ -93,3 +93,5 @@ services:
 volumes:
   jenkins_home:
     driver: local
+docker compose up -d
+docker exec jenkins_home cat /var/jenkins_home/secrets/initialAdminPassword
